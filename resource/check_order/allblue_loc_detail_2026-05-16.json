@@ -1,0 +1,767 @@
+[
+    {
+        "loc": "MH_KUL_BKK"
+    },
+    {
+        "loc": "TW_PUS_OSA"
+    },
+    {
+        "loc": "WS_YYC_YTO"
+    },
+    {
+        "loc": "TG_BKK_DEL"
+    },
+    {
+        "loc": "FB_MAD_SOF"
+    },
+    {
+        "loc": "OZ_TPE_SEL"
+    },
+    {
+        "loc": "WS_YMQ_YTO"
+    },
+    {
+        "loc": "WS_YTO_YYC"
+    },
+    {
+        "loc": "PR_MNL_HKG"
+    },
+    {
+        "loc": "TW_JKT_SEL"
+    },
+    {
+        "loc": "CX_SIN_BJS"
+    },
+    {
+        "loc": "KE_SEL_MFM"
+    },
+    {
+        "loc": "A9_TBS_EVN"
+    },
+    {
+        "loc": "HY_TAS_URC"
+    },
+    {
+        "loc": "CX_BJS_HKG"
+    },
+    {
+        "loc": "QR_SHJ_DOH"
+    },
+    {
+        "loc": "EK_CCU_DXB"
+    },
+    {
+        "loc": "OZ_CAN_NGO"
+    },
+    {
+        "loc": "AT_LYS_CMN"
+    },
+    {
+        "loc": "NH_SHA_OSA"
+    },
+    {
+        "loc": "WS_YQQ_YTO"
+    },
+    {
+        "loc": "OZ_DLC_SEL"
+    },
+    {
+        "loc": "UX_ALC_PMI"
+    },
+    {
+        "loc": "RJ_ATH_AMM"
+    },
+    {
+        "loc": "WS_YYC_YXY"
+    },
+    {
+        "loc": "BR_TPE_SHA"
+    },
+    {
+        "loc": "GA_SIN_JKT"
+    },
+    {
+        "loc": "GA_JKT_SIN"
+    },
+    {
+        "loc": "CI_TPE_SEL"
+    },
+    {
+        "loc": "JU_MAD_BEG"
+    },
+    {
+        "loc": "TW_SEL_RMQ"
+    },
+    {
+        "loc": "CZ_BKK_CKG"
+    },
+    {
+        "loc": "KE_SEL_BJS"
+    },
+    {
+        "loc": "LJ_RMQ_SEL"
+    },
+    {
+        "loc": "QV_VTE_BKK"
+    },
+    {
+        "loc": "AT_CMN_TLS"
+    },
+    {
+        "loc": "PD_YYT_YVR"
+    },
+    {
+        "loc": "NH_TAO_TYO"
+    },
+    {
+        "loc": "MS_SHA_CMN"
+    },
+    {
+        "loc": "PD_YTO_YYT"
+    },
+    {
+        "loc": "WS_YEA_YVR"
+    },
+    {
+        "loc": "ZH_BKK_HGH"
+    },
+    {
+        "loc": "PG_BKK_USM"
+    },
+    {
+        "loc": "UX_GRX_PMI"
+    },
+    {
+        "loc": "CX_TPE_BJS"
+    },
+    {
+        "loc": "MH_SIN_KUL"
+    },
+    {
+        "loc": "AM_MAD_GDL"
+    },
+    {
+        "loc": "ZE_SEL_TYO"
+    },
+    {
+        "loc": "TW_OSA_SEL"
+    },
+    {
+        "loc": "LJ_TPE_CJU"
+    },
+    {
+        "loc": "SL_URT_BKK"
+    },
+    {
+        "loc": "SL_BKK_URT"
+    },
+    {
+        "loc": "MH_KTI_KUL"
+    },
+    {
+        "loc": "8M_MDL_BKK"
+    },
+    {
+        "loc": "KE_SEL_SIN"
+    },
+    {
+        "loc": "TG_CTU_BKK"
+    },
+    {
+        "loc": "TW_SEL_FUK"
+    },
+    {
+        "loc": "7C_TPE_SEL"
+    },
+    {
+        "loc": "LJ_SEL_TPE"
+    },
+    {
+        "loc": "CM_PTY_GUA"
+    },
+    {
+        "loc": "CX_HKG_SHA"
+    },
+    {
+        "loc": "TG_BKK_KMG"
+    },
+    {
+        "loc": "BR_CHI_TYO"
+    },
+    {
+        "loc": "KE_TYO_SEL"
+    },
+    {
+        "loc": "LJ_SEL_RMQ"
+    },
+    {
+        "loc": "YP_TYO_BKK"
+    },
+    {
+        "loc": "DV_ALA_UKK"
+    },
+    {
+        "loc": "KE_SHA_SEL"
+    },
+    {
+        "loc": "WS_YQU_YQQ"
+    },
+    {
+        "loc": "NX_SEL_MFM"
+    },
+    {
+        "loc": "WS_YVR_YEA"
+    },
+    {
+        "loc": "PD_YVR_YYT"
+    },
+    {
+        "loc": "OZ_LAX_CAN"
+    },
+    {
+        "loc": "AM_AMS_MEX"
+    },
+    {
+        "loc": "SL_BKK_TST"
+    },
+    {
+        "loc": "KE_PUS_NGO"
+    },
+    {
+        "loc": "TU_DJE_MRS"
+    },
+    {
+        "loc": "JU_ZAG_HAJ"
+    },
+    {
+        "loc": "OZ_OSA_SEL"
+    },
+    {
+        "loc": "KE_SEL_DLC"
+    },
+    {
+        "loc": "SL_BKK_HKT"
+    },
+    {
+        "loc": "SL_CNX_BKK"
+    },
+    {
+        "loc": "KE_SEL_WUH"
+    },
+    {
+        "loc": "TW_SEL_OSA"
+    },
+    {
+        "loc": "SC_SGN_OSA"
+    },
+    {
+        "loc": "G3_BSB_BHZ"
+    },
+    {
+        "loc": "TW_DAD_SEL"
+    },
+    {
+        "loc": "OZ_CGQ_SEL"
+    },
+    {
+        "loc": "KE_HGH_SEL"
+    },
+    {
+        "loc": "XQ_IZM_AYT"
+    },
+    {
+        "loc": "MH_KUL_HKG"
+    },
+    {
+        "loc": "DY_OSL_AYT"
+    },
+    {
+        "loc": "AW_ACC_KMS"
+    },
+    {
+        "loc": "SZ_TAS_DYU"
+    },
+    {
+        "loc": "LJ_TPE_SEL"
+    },
+    {
+        "loc": "JU_ZRH_BEG"
+    },
+    {
+        "loc": "TG_BKK_CAN"
+    },
+    {
+        "loc": "TG_CAN_BKK"
+    },
+    {
+        "loc": "VS_HRE_LON"
+    },
+    {
+        "loc": "LA_JAU_LIM"
+    },
+    {
+        "loc": "NX_TPE_SHA"
+    },
+    {
+        "loc": "CI_TPE_JKT"
+    },
+    {
+        "loc": "RJ_AQJ_CAI"
+    },
+    {
+        "loc": "KU_BAH_KWI"
+    },
+    {
+        "loc": "K6_BKK_KTI"
+    },
+    {
+        "loc": "VN_SGN_BKK"
+    },
+    {
+        "loc": "OZ_SEL_NGO"
+    },
+    {
+        "loc": "HO_KUL_SHA"
+    },
+    {
+        "loc": "WS_YVR_YYF"
+    },
+    {
+        "loc": "TW_SEL_NHA"
+    },
+    {
+        "loc": "QR_MAN_PEW"
+    },
+    {
+        "loc": "OZ_HGH_SEL"
+    },
+    {
+        "loc": "SV_DPS_SIN"
+    },
+    {
+        "loc": "QR_LON_HKT"
+    },
+    {
+        "loc": "UL_CMB_MLE"
+    },
+    {
+        "loc": "PR_LAX_BJS"
+    },
+    {
+        "loc": "OZ_SGN_SEL"
+    },
+    {
+        "loc": "CX_MAA_HKG"
+    },
+    {
+        "loc": "UX_PMI_BCN"
+    },
+    {
+        "loc": "SV_SSH_RUH"
+    },
+    {
+        "loc": "JU_TIV_BEG"
+    },
+    {
+        "loc": "WS_YQR_YVR"
+    },
+    {
+        "loc": "OZ_NYC_KMG"
+    },
+    {
+        "loc": "VN_PUS_SGN"
+    },
+    {
+        "loc": "OD_PER_JKT"
+    },
+    {
+        "loc": "K6_SAI_KTI"
+    },
+    {
+        "loc": "K6_KTI_SAI"
+    },
+    {
+        "loc": "8M_MDL_CNX"
+    },
+    {
+        "loc": "AM_BCN_SJO"
+    },
+    {
+        "loc": "JU_ATH_ZRH"
+    },
+    {
+        "loc": "KE_SEL_TYO"
+    },
+    {
+        "loc": "GX_BKK_NNG"
+    },
+    {
+        "loc": "KE_PUS_BJS"
+    },
+    {
+        "loc": "TW_CJJ_FUK"
+    },
+    {
+        "loc": "WS_SEL_YYC"
+    },
+    {
+        "loc": "EY_LON_SIN"
+    },
+    {
+        "loc": "RQ_IST_MZR"
+    },
+    {
+        "loc": "BG_KUL_DAC"
+    },
+    {
+        "loc": "VZ_BKK_OSA"
+    },
+    {
+        "loc": "CX_HGH_HKG"
+    },
+    {
+        "loc": "UR_BJM_EBB"
+    },
+    {
+        "loc": "WS_YEA_YTO"
+    },
+    {
+        "loc": "UA_FLL_YMQ"
+    },
+    {
+        "loc": "KE_SEL_TAO"
+    },
+    {
+        "loc": "LJ_TPE_PUS"
+    },
+    {
+        "loc": "OZ_SEL_YNJ"
+    },
+    {
+        "loc": "8M_MDL_RGN"
+    },
+    {
+        "loc": "G3_SAO_RIO"
+    },
+    {
+        "loc": "KE_SEL_KMJ"
+    },
+    {
+        "loc": "UX_MAD_BIO"
+    },
+    {
+        "loc": "KE_PUS_TPE"
+    },
+    {
+        "loc": "CI_TPE_SZX"
+    },
+    {
+        "loc": "NX_OSA_MFM"
+    },
+    {
+        "loc": "TW_SPK_SEL"
+    },
+    {
+        "loc": "HX_HKG_BKK"
+    },
+    {
+        "loc": "UA_ULN_TYO"
+    },
+    {
+        "loc": "7C_HIJ_SEL"
+    },
+    {
+        "loc": "VY_LIS_BCN"
+    },
+    {
+        "loc": "8M_BKK_RGN"
+    },
+    {
+        "loc": "8M_KTI_RGN"
+    },
+    {
+        "loc": "LA_PEM_LIM"
+    },
+    {
+        "loc": "HX_HKG_FUK"
+    },
+    {
+        "loc": "TW_BCN_SEL"
+    },
+    {
+        "loc": "KE_YVR_HKG"
+    },
+    {
+        "loc": "QR_DUS_HKT"
+    },
+    {
+        "loc": "MH_SDK_KUL"
+    },
+    {
+        "loc": "CA_TPE_HGH"
+    },
+    {
+        "loc": "3U_KUL_CTU"
+    },
+    {
+        "loc": "QR_KUL_LON"
+    },
+    {
+        "loc": "CI_SEL_KHH"
+    },
+    {
+        "loc": "JU_BEG_SHA"
+    },
+    {
+        "loc": "CX_CAN_PEN"
+    },
+    {
+        "loc": "LJ_CNX_SEL"
+    },
+    {
+        "loc": "CX_TPE_CHC"
+    },
+    {
+        "loc": "QR_LON_HKG"
+    },
+    {
+        "loc": "RA_KTM_CAN"
+    },
+    {
+        "loc": "JU_LON_BEG"
+    },
+    {
+        "loc": "KE_BJS_SEL"
+    },
+    {
+        "loc": "PD_YTO_YWG"
+    },
+    {
+        "loc": "PD_YTO_NYC"
+    },
+    {
+        "loc": "TW_OSA_TAE"
+    },
+    {
+        "loc": "WY_MCT_BKK"
+    },
+    {
+        "loc": "KE_CJU_BJS"
+    },
+    {
+        "loc": "BR_TPE_CTU"
+    },
+    {
+        "loc": "HX_SYD_HKG"
+    },
+    {
+        "loc": "VN_HKG_SGN"
+    },
+    {
+        "loc": "HX_TPE_CTU"
+    },
+    {
+        "loc": "KE_SEL_NGO"
+    },
+    {
+        "loc": "MH_KUL_SBW"
+    },
+    {
+        "loc": "KE_SEL_RMQ"
+    },
+    {
+        "loc": "A9_EVN_TBS"
+    },
+    {
+        "loc": "NX_RMQ_MFM"
+    },
+    {
+        "loc": "PD_YOW_ORL"
+    },
+    {
+        "loc": "UX_MAD_LCG"
+    },
+    {
+        "loc": "HX_HKG_SEL"
+    },
+    {
+        "loc": "KE_TPE_SEL"
+    },
+    {
+        "loc": "BR_KHH_SHA"
+    },
+    {
+        "loc": "G3_FLN_SRZ"
+    },
+    {
+        "loc": "AT_CKY_CMN"
+    },
+    {
+        "loc": "AC_SHA_NYC"
+    },
+    {
+        "loc": "MH_BKK_KUL"
+    },
+    {
+        "loc": "KM_MLA_BER"
+    },
+    {
+        "loc": "JU_SOF_AMS"
+    },
+    {
+        "loc": "FB_AMS_SOF"
+    },
+    {
+        "loc": "CX_MNL_OSA"
+    },
+    {
+        "loc": "BG_DAC_CCU"
+    },
+    {
+        "loc": "QV_VTE_DAD"
+    },
+    {
+        "loc": "CX_KHH_SHA"
+    },
+    {
+        "loc": "HB_TPE_HKG"
+    },
+    {
+        "loc": "HO_HKG_BRU"
+    },
+    {
+        "loc": "LJ_SEL_TAK"
+    },
+    {
+        "loc": "CX_KHH_HKG"
+    },
+    {
+        "loc": "RA_KTM_BKK"
+    },
+    {
+        "loc": "CX_JKT_HKG"
+    },
+    {
+        "loc": "8M_CNX_RGN"
+    },
+    {
+        "loc": "TW_TPE_SEL"
+    },
+    {
+        "loc": "EK_DXB_MCT"
+    },
+    {
+        "loc": "HY_TAS_BJS"
+    },
+    {
+        "loc": "SL_UBP_BKK"
+    },
+    {
+        "loc": "TS_YQB_YTO"
+    },
+    {
+        "loc": "UX_MAD_VGO"
+    },
+    {
+        "loc": "UX_MAD_AGP"
+    },
+    {
+        "loc": "WS_YWG_YYC"
+    },
+    {
+        "loc": "KE_TSN_SEL"
+    },
+    {
+        "loc": "VN_DEL_HAN"
+    },
+    {
+        "loc": "RA_BKK_KTM"
+    },
+    {
+        "loc": "VN_SHA_SGN"
+    },
+    {
+        "loc": "PW_DAR_ZNZ"
+    },
+    {
+        "loc": "QR_KTM_AUH"
+    },
+    {
+        "loc": "TW_SIN_SEL"
+    },
+    {
+        "loc": "HO_SHA_TYO"
+    },
+    {
+        "loc": "KE_SEL_FUK"
+    },
+    {
+        "loc": "QR_LON_LOS"
+    },
+    {
+        "loc": "KE_TPE_PUS"
+    },
+    {
+        "loc": "KE_PUS_TAO"
+    },
+    {
+        "loc": "SN_BRU_NCE"
+    },
+    {
+        "loc": "WS_YYC_ROM"
+    },
+    {
+        "loc": "G3_SSA_THE"
+    },
+    {
+        "loc": "GF_BAH_COK"
+    },
+    {
+        "loc": "HO_OSA_SHA"
+    },
+    {
+        "loc": "MH_KUL_HKT"
+    },
+    {
+        "loc": "OZ_SEL_SHA"
+    },
+    {
+        "loc": "JX_TPE_PUS"
+    },
+    {
+        "loc": "QR_EDI_LHE"
+    },
+    {
+        "loc": "PD_WAS_YTO"
+    },
+    {
+        "loc": "CI_BKK_TPE"
+    },
+    {
+        "loc": "TG_CEI_BKK"
+    },
+    {
+        "loc": "WS_YMM_YTO"
+    },
+    {
+        "loc": "PD_YEA_YMQ"
+    },
+    {
+        "loc": "CX_TAO_HKG"
+    },
+    {
+        "loc": "JU_ATH_STR"
+    },
+    {
+        "loc": "XQ_AYT_IZM"
+    },
+    {
+        "loc": "TW_SEL_DAD"
+    },
+    {
+        "loc": "EK_DAD_BKK"
+    },
+    {
+        "loc": "SC_OSA_SIN"
+    }
+]

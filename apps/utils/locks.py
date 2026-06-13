@@ -1,0 +1,15 @@
+from threading import Lock, RLock
+
+chrome_lock = Lock()
+flight_cticket_lock = RLock()
+ticket_cticket_lock = RLock()
+flight_sha256Hash_lock = RLock()
+order_prefix_air_code_lock = RLock()
+qa_order_sync_detail_lock = RLock()
+flight_change_sync_order_lock = RLock()
+message_sync_order_lock = RLock()
+logout_notify_lock = RLock()
+manual_new_task_order_lock = RLock()
+monitor_refund_order_lock = RLock()
+wait_order_lock = RLock()
+loc_order_lock = RLock()

@@ -1,0 +1,533 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+<meta charset="utf-8">
+<title>今币账户-充提明细</title>
+<!-- <link href="/static/css/pay/public.css" rel="stylesheet" type="text/css">
+<link href="/static/css/pay/record.css" rel="stylesheet" type="text/css">
+<link href="/static/css/dialog/jquery-ui.custom.css" rel="stylesheet" type="text/css">
+<link href="/static/css/validator/validator.css" rel="stylesheet" type="text/css">
+<link type="text/css" rel="stylesheet" href="/static/js/pay/datepicker/skin/WdatePicker.css">
+<script type="text/javascript" src="/static/js/pay/common/jquery-1.3.2.js"></script>
+<script type="text/javascript" src="/static/js/pay/common/plugins/jquery-ui.js"></script>
+<script type="text/javascript" src="/static/js/pay/common/pay-dialog.js"></script>
+<script type="text/javascript" src="/static/js/pay/common/plugins/formValidator.js"></script>
+<script type="text/javascript" src="/static/js/pay/common/plugins/formValidatorRegex.js"></script>
+<script type="text/javascript" src="/static/js/pay/common/plugins/jquery.pstrength.js"></script>
+<script type="text/javascript" src="/static/js/pay/datepicker/WdatePicker.js"></script>
+<script type="text/javascript" src="/static/js/pay/common/website.js"></script>
+<link type="text/css" rel="stylesheet" href="/static/js/pay/datepicker/skin/WdatePicker.css"> -->
+
+
+<link href="/static/css/pay/public.css" rel="stylesheet" type="text/css">
+<link href="/static/css/pay/record.css" rel="stylesheet" type="text/css">
+<link rel="stylesheet" href="/css/common/set.css"/>
+<link rel="stylesheet" href="/css/pages/index.css"/>
+<script type="text/javascript" src="/js/lib/jquery-1.10.2.min.js"></script>
+<script type="text/javascript" src="/js/page/tab.js"></script>
+<!-- <script type="text/javascript" src="/laydate/laydate.js"></script> -->
+
+<script type="text/javascript" src="/static/js/pay/common/jquery-1.3.2.js"></script>
+<script type="text/javascript" src="/static/js/pay/datepicker/WdatePicker.js"></script>
+<script type="text/javascript" src="/static/js/pay/common/website.js"></script>
+<script type="text/javascript" src="/static/js/pay/common/pay-dialog.js"></script>
+
+<!-- ////////////////
+<script type="text/javascript" src="/plugins/laydate/laydate.js"></script>
+<script type="text/javascript" src="/js/page/tab.js"></script>
+<script type="text/javascript" src="/js/page/datetool.js"></script>
+<!-- //////////////// -->
+
+</head>
+<body>
+
+<!--导航 str-->
+
+
+
+
+      <dvi class="header s_bgImg_1">
+            <div class="g-container f-cb header-g">
+                <div class="f-fl f-pr">
+                   <img src="/images/page/logo_02.png" class="f-pa" alt="" style="top: 20px;left: 0;"/>
+                </div>
+                <div class="f-fr s_fc_aa f-mgr10">
+                	<span><a href="http://www.jintong.net/" target="_Blank">平台首页</a></span>&nbsp;<i></i>
+                    <span class="username">finance@gloryfare.com</span>
+                    <span> <a href="/logout.htm?mtype=2">退出</a></span>&nbsp;<i></i>
+                </div>
+            </div>
+        </dvi>
+
+
+
+<script>
+
+
+$(function(){
+
+$(".navMainItem").click(function(){
+
+			$(".navMainItem").each(function(){
+				$(this).removeClass("active");
+			});
+			$(this).addClass("active");
+
+			$(".navSubItem").each(function(){
+				$(this).css("display","none");
+			});
+
+			var subId = "sub" + $(this).attr("id").replace("main","");
+			$("#"+subId).css("display","block");
+	});
+
+
+});
+
+</script>
+       <div class="nav f-mgt1 s-bgCl-aa s_fc_ac s-fs14">
+            <div class="g-container">
+	       		<ul class="f-cb">
+                    <li class="navMainItem" id="main1" ><span>
+                   	 我的账户
+                    	<!-- <a href="#"></a></span> -->
+                    </li>
+                    <li class="navMainItem" id="main2" ><span>
+                   	 交易管理
+                    	<!-- <a href="#"></a></span> -->
+                    </li>
+                    <li class="navMainItem" id="main3" ><span>
+                   	 资金管理
+                    	<!-- <a href="#"></a></span> -->
+                    </li>
+                    <li class="navMainItem" id="main4" ><span>
+                   	 账单管理
+                    	<!-- <a href="#"></a></span> -->
+                    </li>
+                    <li class="navMainItem" id="main5" ><span>
+                   	 安全中心
+                    	<!-- <a href="#"></a></span> -->
+                    </li>
+	       		</ul>
+	       </div>
+       </div>
+
+	      		 <!-- none -->
+		       <div class="navSubItem acutinfo g-container s-bgCl-ab s-ff-aa" id="sub1" style="display:none;" class="acutinfo g-container s-bgCl-ab s-ff-aa">
+							<ul class="f-cb">
+											<li><span><a href="/corp/myAccount.htm">基本信息</a></span></li>
+											<li><span><a href="/corp/accountInfo.htm">账户信息</a></span></li>
+											<li><span><a href="/corp/queryBalanceDetail.htm">账户余额明细</a></span></li>
+											<li><span><a href="/corp/shuoming.htm">使用说明</a></span></li>
+							 </ul>
+		 		</div>
+	      		 <!--  -->
+		       <div class="navSubItem acutinfo g-container s-bgCl-ab s-ff-aa" id="sub2" style="display:none;" class="acutinfo g-container s-bgCl-ab s-ff-aa">
+							<ul class="f-cb">
+											<li><span><a href="/corp/acctPayQuery/orderDetailQuery.htm">交易明细</a></span></li>
+											<li><span><a href="/corp/queryOrder.htm">充提明细</a></span></li>
+												<script>
+												$(function(){
+												//alert("to click " + "#main"+2)
+													$("#main"+2).click();
+												  });
+												  </script>
+											<li><span><a href="/corp/offlineDepositList.htm">线下充值记录</a></span></li>
+											<li><span><a href="/corp/FreezeSummary/list.htm">冻结汇总</a></span></li>
+											<li><span><a href="/corp/freezeQueryCon/list.htm">冻结明细记录</a></span></li>
+							 </ul>
+		 		</div>
+	      		 <!--  -->
+		       <div class="navSubItem acutinfo g-container s-bgCl-ab s-ff-aa" id="sub3" style="display:none;" class="acutinfo g-container s-bgCl-ab s-ff-aa">
+							<ul class="f-cb">
+											<li><span><a href="/corp/aliCharge/getChargePage.htm">渠道充值</a></span></li>
+											<li><span><a href="/corp/withdrawindex.htm">结算转账</a></span></li>
+							 </ul>
+		 		</div>
+	      		 <!--  -->
+		       <div class="navSubItem acutinfo g-container s-bgCl-ab s-ff-aa" id="sub4" style="display:none;" class="acutinfo g-container s-bgCl-ab s-ff-aa">
+							<ul class="f-cb">
+											<li><span><a href="/corp/query_detailbill.htm">余额日汇总</a></span></li>
+											<li><span><a href="/corp/query_monthybill.htm">余额月汇总</a></span></li>
+							 </ul>
+		 		</div>
+	      		 <!--  -->
+		       <div class="navSubItem acutinfo g-container s-bgCl-ab s-ff-aa" id="sub5" style="display:none;" class="acutinfo g-container s-bgCl-ab s-ff-aa">
+							<ul class="f-cb">
+											<li><span><a href="/corp/editCorpBankCard.htm">实名认证</a></span></li>
+											<li><span><a href="/corp/accountActive.htm?method=accountSafe">安全设置</a></span></li>
+							 </ul>
+		 		</div>
+<!--导航 end-->
+<!--主内容 str -->
+<div class="container">
+
+<!--侧导航企业版 end -->
+
+	<div>
+		<!--订单查询开始-->
+		<div class="order_search">
+			<form class="form single" action="/corp/queryOrder.htm" method="post" name="compositionListForm" id="compositionListForm">
+			<label class="side w50">时间：</label>
+			<!-- 	<input type="text" class="Wdate inp_normal w130" name="startTime" onfocus="WdatePicker({dateFmt:'yyyy-MM-dd HH:mm'})" readonly="readonly" id="startTime" gtbfieldid="109" value="">
+			<span>—</span>
+			<input type="text" class="Wdate inp_normal w130" name="endTime" onfocus="WdatePicker({dateFmt:'yyyy-MM-dd HH:mm'})" readonly="readonly" id="endTime" gtbfieldid="110" value=""> -->
+			 <span><input type="text"  name="beginTime" value="2025-01-01" readonly onClick="WdatePicker({dateFmt:'yyyy-MM-dd'})" style="width:120px;" class="ipt ipt24" id="start-1"/></span>
+                -
+                <span><input type="text"  name="endTime" value="2026-01-01"  readonly onClick="WdatePicker({dateFmt:'yyyy-MM-dd'})" style="width:120px;" class="ipt ipt24" id="end-1"/></span>
+
+			<label class="side">交易类型：</label>
+			<select id="dealType" name="dealType" class="inp_normal w100">
+				<option value="1" selected="selected">结算申请</option>
+				<option value="2" >充值</option>
+			</select>
+			<a href="javascript:void(0)" onclick="transferSubmit()"
+                class="btn btn-ab f-mgl20">查询</a>
+			<input type="hidden" id="orderStatus" name="orderStatus"  value="9"/>
+			   &nbsp;&nbsp;&nbsp;&nbsp;
+                 <a href="javascript:download()">下载查询结果</a>
+
+                <input type="hidden" id="income" name="income"  value="0.00" >
+			<input type="hidden" id="paycount" name="paycount"  value="204150690.50" >
+			</form>
+		</div>
+
+<!--订单查询结束-->
+<!--记录明细开始-->
+<div class="refund_list">
+<div class="refund_title"><!--tab str -->
+<div class="mode_tit">
+<h2  val="0" value="9" name="showLabe"><a href="#">全部交易</a></h2>
+<!--
+<h2  val="1" value="101" name="showLabe"><a href="#">正在交易</a></h2>
+<h2  val="2" value="111" name="showLabe"><a href="#">已完成交易</a></h2>
+<h2  val="3" value="112" name="showLabe"><a href="#">失败的交易</a></h2>
+ -->
+
+</div>
+
+<!--tab str -->
+<span>
+<!-- <a href="#;" onclick="download();">	导出EXCEL</a> -->
+</span>
+</div>
+<div class="refund_box"><!--价格开始-->
+<div class="list_sum">
+<!-- select id="queryProSelect"	name="queryProSelect">
+	<option value="queryProAll">全部明细</option>
+	<option value="weekPro">本周</option>
+	<option value="monthPro">本月</option>
+	<option value="daypro">今日</option>
+</select-->
+
+<div class="price">
+<span>总收入：<em class="num_price">
+0.00
+</em>元
+</span>
+<span>总支出：<em class="num_price">
+204150690.50
+</em>元</span>
+</div>
+
+</div>
+<!--价格结束--> <!--充退记录表开始-->
+<div class="barg_table" style="text-align: center;">
+<table>
+	<tr>
+		<th width="18%" align="center">日 期</th>
+		<th width="10%">交易名称</th>
+		<th>交易号</th>
+		<th width="10%">收支</th>
+		<th width="20%">状态</th>
+		<th width="10%">金额(元)</th>
+		<th width="10%">费用(元)</th>
+	</tr>
+				<tr class="gray">
+					<td>
+						<span class="time">
+							2025-12-18 08:55:07
+						</span>
+					</td>
+					<td>
+							结算申请
+					</td>
+					<td>2002512180855225422</td>
+					<td>
+						支出
+					</td>
+					<td>
+						成功
+											</td>
+					<td><em class="num_price">1300000.00</em></td>
+					<td><em class="num_price">0.00</em></td>
+				</tr>
+				<tr >
+					<td>
+						<span class="time">
+							2025-12-17 08:51:51
+						</span>
+					</td>
+					<td>
+							结算申请
+					</td>
+					<td>2002512170851225368</td>
+					<td>
+						支出
+					</td>
+					<td>
+						成功
+											</td>
+					<td><em class="num_price">1300000.00</em></td>
+					<td><em class="num_price">0.00</em></td>
+				</tr>
+				<tr class="gray">
+					<td>
+						<span class="time">
+							2025-12-16 08:55:32
+						</span>
+					</td>
+					<td>
+							结算申请
+					</td>
+					<td>2002512160855225319</td>
+					<td>
+						支出
+					</td>
+					<td>
+						成功
+											</td>
+					<td><em class="num_price">1280000.00</em></td>
+					<td><em class="num_price">0.00</em></td>
+				</tr>
+				<tr >
+					<td>
+						<span class="time">
+							2025-12-15 09:08:22
+						</span>
+					</td>
+					<td>
+							结算申请
+					</td>
+					<td>2002512150908225252</td>
+					<td>
+						支出
+					</td>
+					<td>
+						成功
+											</td>
+					<td><em class="num_price">1933734.50</em></td>
+					<td><em class="num_price">0.00</em></td>
+				</tr>
+				<tr class="gray">
+					<td>
+						<span class="time">
+							2025-12-13 10:53:33
+						</span>
+					</td>
+					<td>
+							结算申请
+					</td>
+					<td>2002512131053225220</td>
+					<td>
+						支出
+					</td>
+					<td>
+						成功
+											</td>
+					<td><em class="num_price">49999.00</em></td>
+					<td><em class="num_price">0.00</em></td>
+				</tr>
+				<tr >
+					<td>
+						<span class="time">
+							2025-12-13 10:53:20
+						</span>
+					</td>
+					<td>
+							结算申请
+					</td>
+					<td>2002512131053225219</td>
+					<td>
+						支出
+					</td>
+					<td>
+						成功
+											</td>
+					<td><em class="num_price">49999.00</em></td>
+					<td><em class="num_price">0.00</em></td>
+				</tr>
+				<tr class="gray">
+					<td>
+						<span class="time">
+							2025-12-13 10:53:04
+						</span>
+					</td>
+					<td>
+							结算申请
+					</td>
+					<td>2002512131053225218</td>
+					<td>
+						支出
+					</td>
+					<td>
+						成功
+											</td>
+					<td><em class="num_price">49999.00</em></td>
+					<td><em class="num_price">0.00</em></td>
+				</tr>
+				<tr >
+					<td>
+						<span class="time">
+							2025-12-13 10:52:43
+						</span>
+					</td>
+					<td>
+							结算申请
+					</td>
+					<td>2002512131052225217</td>
+					<td>
+						支出
+					</td>
+					<td>
+						成功
+											</td>
+					<td><em class="num_price">49999.00</em></td>
+					<td><em class="num_price">0.00</em></td>
+				</tr>
+				<tr class="gray">
+					<td>
+						<span class="time">
+							2025-12-13 10:52:28
+						</span>
+					</td>
+					<td>
+							结算申请
+					</td>
+					<td>2002512131052225216</td>
+					<td>
+						支出
+					</td>
+					<td>
+						成功
+											</td>
+					<td><em class="num_price">49999.00</em></td>
+					<td><em class="num_price">0.00</em></td>
+				</tr>
+				<tr >
+					<td>
+						<span class="time">
+							2025-12-13 10:52:13
+						</span>
+					</td>
+					<td>
+							结算申请
+					</td>
+					<td>2002512131052225215</td>
+					<td>
+						支出
+					</td>
+					<td>
+						成功
+											</td>
+					<td><em class="num_price">49999.00</em></td>
+					<td><em class="num_price">0.00</em></td>
+				</tr>
+</table>
+</div>
+
+
+        <div class="page">
+         <a href="/corp/withdrawOrderQuery.htm?isLogin=1&beginTime=2025-01-01&endTime=2026-01-01&orderStatus=9&dealType=1&pager_offset=1"  title="首页" >首页</a>
+         <a href="/corp/withdrawOrderQuery.htm?isLogin=1&beginTime=2025-01-01&endTime=2026-01-01&orderStatus=9&dealType=1&pager_offset=2">上一页</a>
+
+            	<a href="/corp/withdrawOrderQuery.htm?isLogin=1&beginTime=2025-01-01&endTime=2026-01-01&orderStatus=9&dealType=1&pager_offset=1">1</a>
+            	<a href="/corp/withdrawOrderQuery.htm?isLogin=1&beginTime=2025-01-01&endTime=2026-01-01&orderStatus=9&dealType=1&pager_offset=2">2</a>
+               <a href="javascript:void(0);" class="cur">3</a>
+            	<a href="/corp/withdrawOrderQuery.htm?isLogin=1&beginTime=2025-01-01&endTime=2026-01-01&orderStatus=9&dealType=1&pager_offset=4">4</a>
+            	<a href="/corp/withdrawOrderQuery.htm?isLogin=1&beginTime=2025-01-01&endTime=2026-01-01&orderStatus=9&dealType=1&pager_offset=5">5</a>
+            	<a href="/corp/withdrawOrderQuery.htm?isLogin=1&beginTime=2025-01-01&endTime=2026-01-01&orderStatus=9&dealType=1&pager_offset=6">6</a>
+            	<a href="/corp/withdrawOrderQuery.htm?isLogin=1&beginTime=2025-01-01&endTime=2026-01-01&orderStatus=9&dealType=1&pager_offset=7">7</a>
+          <a href="/corp/withdrawOrderQuery.htm?isLogin=1&beginTime=2025-01-01&endTime=2026-01-01&orderStatus=9&dealType=1&pager_offset=7" title="向后5页">...</a>
+
+	   	  <a href="/corp/withdrawOrderQuery.htm?isLogin=1&beginTime=2025-01-01&endTime=2026-01-01&orderStatus=9&dealType=1&pager_offset=4" title="下一页">下一页</a>
+      	  <a href="/corp/withdrawOrderQuery.htm?isLogin=1&beginTime=2025-01-01&endTime=2026-01-01&orderStatus=9&dealType=1&pager_offset=29" title="尾页">尾页</a>
+
+
+</div>
+
+
+
+
+
+
+
+</div>
+<input type="hidden" value="3" id="curPage">
+</div>
+
+<!--退款记录明细结束--></div>
+</div>
+<div id="resultListDiv"/>
+<!--主内容 end -->
+</div>
+<!--footer -->
+
+<script type="text/javascript" charset="utf-8">
+
+function labeShow(id){
+	$("h2[name=showLabe]").each(function(){
+			if($(this).attr("val")==id){
+					$(this).addClass('sel');
+					$("#orderStatus").val($(this).attr('value'));
+				}else{
+					$(this).removeClass('sel');
+				}
+	});
+};
+
+
+
+function download(){
+	var d = document.forms['compositionListForm'];
+	var dealType = d.dealType.value;
+	if(parseInt(dealType) == 0){
+		d.action = '/corp/allOrderQuery.htm?method=downLoad';
+	}else if(parseInt(dealType) == 1){
+		d.action = '/corp/withdrawOrderQuery.htm?method=newdownLoad';
+	}else if(parseInt(dealType) == 2){
+		d.action = '/corp/chargeOrderQuery.htm?method=newdownLoad';
+	}
+	d.submit();
+}
+
+
+function transferSubmit(){
+
+	var d = document.forms['compositionListForm'];
+	var dealType = d.dealType.value;
+	if(parseInt(dealType) == 0){
+		d.action = '/corp/allOrderQuery.htm';
+	}else if(parseInt(dealType) == 1){
+		d.action = '/corp/withdrawOrderQuery.htm';
+	}else if(parseInt(dealType) == 2){
+		d.action = '/corp/chargeOrderQuery.htm';     //'/corp/querychargeOrder.htm';
+	}
+	d.submit();
+}
+
+
+$(function(){
+	/* $("#start-1").simpleDatepicker({compare:true,compareTime:'endTime'}); */
+	$("h2[name=showLabe]").click(function(){
+		labeShow($(this).attr("val"));
+		transferSubmit();
+	});
+
+	$(".page").css({"text-align":"center"});
+});
+
+
+</script>
+</body>
+</html>

@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>废旧出新订单Excel文件管理</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Microsoft YaHei', Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+        
+        .header p {
+            font-size: 14px;
+            opacity: 0.9;
+        }
+        
+        .content {
+            padding: 30px;
+        }
+        
+        .toolbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+            padding: 15px;
+            background: #f8f9fa;
+            border-radius: 5px;
+        }
+        
+        .refresh-btn {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 14px;
+            transition: transform 0.2s;
+        }
+        
+        .refresh-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+        
+        .file-count {
+            font-size: 14px;
+            color: #666;
+        }
+        
+        .file-list {
+            display: grid;
+            gap: 15px;
+        }
+        
+        .file-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 8px;
+            border-left: 4px solid #667eea;
+            transition: all 0.3s;
+        }
+        
+        .file-item:hover {
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transform: translateX(5px);
+        }
+        
+        .file-info {
+            flex: 1;
+        }
+        
+        .file-name {
+            font-size: 16px;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 8px;
+        }
+        
+        .file-meta {
+            display: flex;
+            gap: 20px;
+            font-size: 13px;
+            color: #666;
+        }
+        
+        .file-meta span {
+            display: flex;
+            align-items: center;
+        }
+        
+        .file-actions {
+            display: flex;
+            gap: 10px;
+        }
+        
+        .btn {
+            padding: 8px 16px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 13px;
+            transition: all 0.3s;
+            text-decoration: none;
+            display: inline-block;
+        }
+        
+        .btn-view {
+            background: #28a745;
+            color: white;
+        }
+        
+        .btn-view:hover {
+            background: #218838;
+            box-shadow: 0 3px 10px rgba(40, 167, 69, 0.3);
+        }
+        
+        .btn-download {
+            background: #007bff;
+            color: white;
+        }
+        
+        .btn-download:hover {
+            background: #0056b3;
+            box-shadow: 0 3px 10px rgba(0, 123, 255, 0.3);
+        }
+        
+        .loading {
+            text-align: center;
+            padding: 40px;
+            color: #666;
+        }
+        
+        .error {
+            text-align: center;
+            padding: 40px;
+            color: #dc3545;
+        }
+        
+        .empty {
+            text-align: center;
+            padding: 40px;
+            color: #999;
+        }
+        
+        .icon {
+            margin-right: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📊 废旧出新订单Excel文件管理</h1>
+            <p>查看和下载自动生成的订单数据文件</p>
+        </div>
+        
+        <div class="content">
+            <div class="toolbar">
+                <div class="file-count" id="fileCount">加载中...</div>
+                <button class="refresh-btn" onclick="loadFileList()">
+                    🔄 刷新列表
+                </button>
+            </div>
+            
+            <div id="fileList" class="file-list">
+                <div class="loading">正在加载文件列表...</div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const API_BASE = 'http://localhost:9913';
+        
+        // 格式化文件大小
+        function formatFileSize(bytes) {
+            if (bytes === 0) return '0 B';
+            const k = 1024;
+            const sizes = ['B', 'KB', 'MB', 'GB'];
+            const i = Math.floor(Math.log(bytes) / Math.log(k));
+            return Math.round(bytes / Math.pow(k, i) * 100) / 100 + ' ' + sizes[i];
+        }
+        
+        // 加载文件列表
+        async function loadFileList() {
+            const fileListDiv = document.getElementById('fileList');
+            const fileCountDiv = document.getElementById('fileCount');
+            
+            fileListDiv.innerHTML = '<div class="loading">正在加载文件列表...</div>';
+            
+            try {
+                const response = await fetch(`${API_BASE}/api/manual_task/excel/list`);
+                const result = await response.json();
+                
+                if (result.code === 0 && result.data) {
+                    const files = result.data;
+                    fileCountDiv.textContent = `共找到 ${files.length} 个文件`;
+                    
+                    if (files.length === 0) {
+                        fileListDiv.innerHTML = '<div class="empty">暂无文件</div>';
+                        return;
+                    }
+                    
+                    fileListDiv.innerHTML = files.map(file => `
+                        <div class="file-item">
+                            <div class="file-info">
+                                <div class="file-name">📄 ${file.filename}</div>
+                                <div class="file-meta">
+                                    <span>📅 ${file.modified_time}</span>
+                                    <span>📦 ${formatFileSize(file.size)}</span>
+                                </div>
+                            </div>
+                            <div class="file-actions">
+                                <button class="btn btn-view" onclick="previewFile('${file.filename}')">
+                                    👁️ 在线预览
+                                </button>
+                                <button class="btn btn-download" onclick="viewFile('${file.filename}')">
+                                    📄 查看文件
+                                </button>
+                                <button class="btn btn-download" onclick="downloadFile('${file.filename}')">
+                                    ⬇️ 下载
+                                </button>
+                            </div>
+                        </div>
+                    `).join('');
+                } else {
+                    fileListDiv.innerHTML = `<div class="error">加载失败: ${result.message}</div>`;
+                }
+            } catch (error) {
+                console.error('加载文件列表失败:', error);
+                fileListDiv.innerHTML = `<div class="error">加载失败: ${error.message}</div>`;
+            }
+        }
+        
+        // 预览文件（HTML表格形式）
+        function previewFile(filename) {
+            window.open(`${API_BASE}/api/manual_task/excel/preview?filename=${encodeURIComponent(filename)}`, '_blank');
+        }
+        
+        // 查看文件（原始Excel文件）
+        function viewFile(filename) {
+            window.open(`${API_BASE}/api/manual_task/excel/view?filename=${encodeURIComponent(filename)}`, '_blank');
+        }
+        
+        // 下载文件
+        function downloadFile(filename) {
+            window.location.href = `${API_BASE}/api/manual_task/excel/download?filename=${encodeURIComponent(filename)}`;
+        }
+        
+        // 页面加载时自动加载文件列表
+        window.onload = loadFileList;
+    </script>
+</body>
+</html>

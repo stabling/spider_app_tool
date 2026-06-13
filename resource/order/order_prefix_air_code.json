@@ -1,0 +1,1047 @@
+[
+    {
+        "order_prefix": "205",
+        "air_code": "NH",
+        "cn_name": "全日空航空公司"
+    },
+    {
+        "order_prefix": "176",
+        "air_code": "EK",
+        "cn_name": "阿联酋航空"
+    },
+    {
+        "order_prefix": "618",
+        "air_code": "SQ",
+        "cn_name": "新加坡航空"
+    },
+    {
+        "order_prefix": "982",
+        "air_code": "BX",
+        "cn_name": "釜山航空"
+    },
+    {
+        "order_prefix": "880",
+        "air_code": "HU",
+        "cn_name": "海南航空"
+    },
+    {
+        "order_prefix": "297",
+        "air_code": "CI",
+        "cn_name": "中华航空"
+    },
+    {
+        "order_prefix": "189",
+        "air_code": "JX",
+        "cn_name": "星宇航空"
+    },
+    {
+        "order_prefix": "451",
+        "air_code": "PD",
+        "cn_name": "波特航空"
+    },
+    {
+        "order_prefix": "232",
+        "air_code": "MH",
+        "cn_name": "马来西亚航空"
+    },
+    {
+        "order_prefix": "018",
+        "air_code": "HO",
+        "cn_name": "上海吉祥航空"
+    },
+    {
+        "order_prefix": "722",
+        "air_code": "TW",
+        "cn_name": "德威航空"
+    },
+    {
+        "order_prefix": "851",
+        "air_code": "HX",
+        "cn_name": "香港航空"
+    },
+    {
+        "order_prefix": "217",
+        "air_code": "TG",
+        "cn_name": "泰国国际航空"
+    },
+    {
+        "order_prefix": "826",
+        "air_code": "GS",
+        "cn_name": "天津航空"
+    },
+    {
+        "order_prefix": "139",
+        "air_code": "AM",
+        "cn_name": "墨西哥航空"
+    },
+    {
+        "order_prefix": "350",
+        "air_code": "YP",
+        "cn_name": "普莱米娅航空"
+    },
+    {
+        "order_prefix": "188",
+        "air_code": "K6",
+        "cn_name": "柬埔寨吴哥航空"
+    },
+    {
+        "order_prefix": "031",
+        "air_code": "PW",
+        "cn_name": "精密航空"
+    },
+    {
+        "order_prefix": "131",
+        "air_code": "JL",
+        "cn_name": "日本航空公司"
+    },
+    {
+        "order_prefix": "065",
+        "air_code": "SV",
+        "cn_name": "沙特阿拉伯航空"
+    },
+    {
+        "order_prefix": "328",
+        "air_code": "DY",
+        "cn_name": "挪威航空"
+    },
+    {
+        "order_prefix": "876",
+        "air_code": "3U",
+        "cn_name": "四川航空"
+    },
+    {
+        "order_prefix": "180",
+        "air_code": "KE",
+        "cn_name": "大韩航空公司"
+    },
+    {
+        "order_prefix": "988",
+        "air_code": "OZ",
+        "cn_name": "韩亚航空"
+    },
+    {
+        "order_prefix": "055",
+        "air_code": "AZ",
+        "cn_name": "ITA意大利航空"
+    },
+    {
+        "order_prefix": "157",
+        "air_code": "QR",
+        "cn_name": "卡塔尔航空公司"
+    },
+    {
+        "order_prefix": "695",
+        "air_code": "BR",
+        "cn_name": "台湾长荣航空"
+    },
+    {
+        "order_prefix": "141",
+        "air_code": "FZ",
+        "cn_name": "迪拜航空"
+    },
+    {
+        "order_prefix": "250",
+        "air_code": "HY",
+        "cn_name": "乌兹别克斯坦航空"
+    },
+    {
+        "order_prefix": "649",
+        "air_code": "TS",
+        "cn_name": "越洋航空"
+    },
+    {
+        "order_prefix": "829",
+        "air_code": "PG",
+        "cn_name": "曼谷航空"
+    },
+    {
+        "order_prefix": "996",
+        "air_code": "UX",
+        "cn_name": "欧罗巴航空"
+    },
+    {
+        "order_prefix": "607",
+        "air_code": "EY",
+        "cn_name": "阿提哈德航空"
+    },
+    {
+        "order_prefix": "324",
+        "air_code": "SC",
+        "cn_name": "山东航空"
+    },
+    {
+        "order_prefix": "910",
+        "air_code": "WY",
+        "cn_name": "阿曼航空"
+    },
+    {
+        "order_prefix": "310",
+        "air_code": "SL",
+        "cn_name": "泰国狮子航空"
+    },
+    {
+        "order_prefix": "077",
+        "air_code": "MS",
+        "cn_name": "埃及航空"
+    },
+    {
+        "order_prefix": "738",
+        "air_code": "VN",
+        "cn_name": "越南航空"
+    },
+    {
+        "order_prefix": "512",
+        "air_code": "RJ",
+        "cn_name": "皇家约旦航空"
+    },
+    {
+        "order_prefix": "838",
+        "air_code": "WS",
+        "cn_name": "西捷航空"
+    },
+    {
+        "order_prefix": "079",
+        "air_code": "PR",
+        "cn_name": "菲律宾航空"
+    },
+    {
+        "order_prefix": "260",
+        "air_code": "FJ",
+        "cn_name": "斐济航空"
+    },
+    {
+        "order_prefix": "325",
+        "air_code": "NP",
+        "cn_name": "尼罗河航空"
+    },
+    {
+        "order_prefix": "603",
+        "air_code": "UL",
+        "cn_name": "斯里兰卡航空"
+    },
+    {
+        "order_prefix": "115",
+        "air_code": "JU",
+        "cn_name": "塞尔维亚航空"
+    },
+    {
+        "order_prefix": "006",
+        "air_code": "DL",
+        "cn_name": "达美航空"
+    },
+    {
+        "order_prefix": "117",
+        "air_code": "SK",
+        "cn_name": "北欧航空"
+    },
+    {
+        "order_prefix": "071",
+        "air_code": "ET",
+        "cn_name": "埃塞俄比亚航空"
+    },
+    {
+        "order_prefix": "779",
+        "air_code": "BS",
+        "cn_name": "孟加拉优速航空"
+    },
+    {
+        "order_prefix": "816",
+        "air_code": "OD",
+        "cn_name": "马印航空"
+    },
+    {
+        "order_prefix": "235",
+        "air_code": "TK",
+        "cn_name": "土耳其航空"
+    },
+    {
+        "order_prefix": "014",
+        "air_code": "AC",
+        "cn_name": "加拿大航空公司"
+    },
+    {
+        "order_prefix": "724",
+        "air_code": "LX",
+        "cn_name": "瑞士国际航空"
+    },
+    {
+        "order_prefix": "045",
+        "air_code": "LA",
+        "cn_name": "智利国家航空"
+    },
+    {
+        "order_prefix": "767",
+        "air_code": "RC",
+        "cn_name": "法罗群岛大西洋航空"
+    },
+    {
+        "order_prefix": "465",
+        "air_code": "KC",
+        "cn_name": "阿斯塔纳航空"
+    },
+    {
+        "order_prefix": "285",
+        "air_code": "RA",
+        "cn_name": "尼泊尔皇家航空公司"
+    },
+    {
+        "order_prefix": "111",
+        "air_code": "UP",
+        "cn_name": "巴哈马航空"
+    },
+    {
+        "order_prefix": "706",
+        "air_code": "KQ",
+        "cn_name": "肯尼亚航空"
+    },
+    {
+        "order_prefix": "771",
+        "air_code": "J2",
+        "cn_name": "阿塞拜疆航空"
+    },
+    {
+        "order_prefix": "076",
+        "air_code": "ME",
+        "cn_name": "中东航空"
+    },
+    {
+        "order_prefix": "599",
+        "air_code": "8M",
+        "cn_name": "缅甸国际航空"
+    },
+    {
+        "order_prefix": "806",
+        "air_code": "7C",
+        "cn_name": "济州航空"
+    },
+    {
+        "order_prefix": "072",
+        "air_code": "GF",
+        "cn_name": "海湾航空"
+    },
+    {
+        "order_prefix": "173",
+        "air_code": "HA",
+        "cn_name": "夏威夷航空"
+    },
+    {
+        "order_prefix": "001",
+        "air_code": "AA",
+        "cn_name": "美国航空公司"
+    },
+    {
+        "order_prefix": "086",
+        "air_code": "NZ",
+        "cn_name": "新西兰航空"
+    },
+    {
+        "order_prefix": "126",
+        "air_code": "GA",
+        "cn_name": "印尼鹰航"
+    },
+    {
+        "order_prefix": "081",
+        "air_code": "QF",
+        "cn_name": "澳洲航空"
+    },
+    {
+        "order_prefix": "675",
+        "air_code": "NX",
+        "cn_name": "澳门航空公司"
+    },
+    {
+        "order_prefix": "027",
+        "air_code": "AS",
+        "cn_name": "阿拉斯加航空公司"
+    },
+    {
+        "order_prefix": "932",
+        "air_code": "VS",
+        "cn_name": "维珍航空"
+    },
+    {
+        "order_prefix": "781",
+        "air_code": "MU",
+        "cn_name": "中国东方航空"
+    },
+    {
+        "order_prefix": "872",
+        "air_code": "GX",
+        "cn_name": "北部湾航空"
+    },
+    {
+        "order_prefix": "197",
+        "air_code": "TC",
+        "cn_name": "坦桑尼亚航空"
+    },
+    {
+        "order_prefix": "016",
+        "air_code": "UA",
+        "cn_name": "联合航空"
+    },
+    {
+        "order_prefix": "997",
+        "air_code": "BG",
+        "cn_name": "孟加拉航空公司"
+    },
+    {
+        "order_prefix": "718",
+        "air_code": "LJ",
+        "cn_name": "韩国真航空公司"
+    },
+    {
+        "order_prefix": "279",
+        "air_code": "B6",
+        "cn_name": "捷蓝航空"
+    },
+    {
+        "order_prefix": "127",
+        "air_code": "G3",
+        "cn_name": "高尔航空"
+    },
+    {
+        "order_prefix": "820",
+        "air_code": "RS",
+        "cn_name": "首尔航空"
+    },
+    {
+        "order_prefix": "098",
+        "air_code": "AI",
+        "cn_name": "印度航空公司"
+    },
+    {
+        "order_prefix": "192",
+        "air_code": "PY",
+        "cn_name": "苏里南航空"
+    },
+    {
+        "order_prefix": "803",
+        "air_code": "AE",
+        "cn_name": "华信航空"
+    },
+    {
+        "order_prefix": "283",
+        "air_code": "HB",
+        "cn_name": "大湾区航空"
+    },
+    {
+        "order_prefix": "289",
+        "air_code": "OM",
+        "cn_name": "蒙古航空公司"
+    },
+    {
+        "order_prefix": "105",
+        "air_code": "AY",
+        "cn_name": "芬兰航空"
+    },
+    {
+        "order_prefix": "061",
+        "air_code": "HM",
+        "cn_name": "塞舌尔航空"
+    },
+    {
+        "order_prefix": "147",
+        "air_code": "AT",
+        "cn_name": "摩洛哥皇家航空"
+    },
+    {
+        "order_prefix": "701",
+        "air_code": "WF",
+        "cn_name": "维德罗航空"
+    },
+    {
+        "order_prefix": "938",
+        "air_code": "ID",
+        "cn_name": "印尼峇迪航空"
+    },
+    {
+        "order_prefix": "633",
+        "air_code": "GQ",
+        "cn_name": "蓝天快运"
+    },
+    {
+        "order_prefix": "839",
+        "air_code": "ZE",
+        "cn_name": "韩国易斯达航空"
+    },
+    {
+        "order_prefix": "146",
+        "air_code": "XK",
+        "cn_name": "科西嘉航空"
+    },
+    {
+        "order_prefix": "795",
+        "air_code": "VA",
+        "cn_name": "澳洲维珍航空"
+    },
+    {
+        "order_prefix": "239",
+        "air_code": "MK",
+        "cn_name": "毛里裘斯航空"
+    },
+    {
+        "order_prefix": "134",
+        "air_code": "AV",
+        "cn_name": "哥伦比亚国家航空公司"
+    },
+    {
+        "order_prefix": "124",
+        "air_code": "AH",
+        "cn_name": "阿尔及利亚航空"
+    },
+    {
+        "order_prefix": "108",
+        "air_code": "FI",
+        "cn_name": "冰岛航空"
+    },
+    {
+        "order_prefix": "229",
+        "air_code": "KU",
+        "cn_name": "科威特航空"
+    },
+    {
+        "order_prefix": "125",
+        "air_code": "BA",
+        "cn_name": "英国航空"
+    },
+    {
+        "order_prefix": "083",
+        "air_code": "SA",
+        "cn_name": "南非航空"
+    },
+    {
+        "order_prefix": "075",
+        "air_code": "IB",
+        "cn_name": "西班牙国家航空"
+    },
+    {
+        "order_prefix": "047",
+        "air_code": "TP",
+        "cn_name": "葡萄牙航空"
+    },
+    {
+        "order_prefix": "525",
+        "air_code": "B7",
+        "cn_name": "台湾立荣航空"
+    },
+    {
+        "order_prefix": "703",
+        "air_code": "NO",
+        "cn_name": "尼奥斯航空"
+    },
+    {
+        "order_prefix": "199",
+        "air_code": "TU",
+        "cn_name": "突尼斯航空"
+    },
+    {
+        "order_prefix": "978",
+        "air_code": "VJ",
+        "cn_name": "越捷航空"
+    },
+    {
+        "order_prefix": "257",
+        "air_code": "OS",
+        "cn_name": "奥地利航空"
+    },
+    {
+        "order_prefix": "128",
+        "air_code": "UO",
+        "cn_name": "香港快运航空"
+    },
+    {
+        "order_prefix": "459",
+        "air_code": "WB",
+        "cn_name": "卢旺达航空"
+    },
+    {
+        "order_prefix": "731",
+        "air_code": "MF",
+        "cn_name": "厦门航空"
+    },
+    {
+        "order_prefix": "281",
+        "air_code": "RO",
+        "cn_name": "罗马尼亚航空"
+    },
+    {
+        "order_prefix": "331",
+        "air_code": "S4",
+        "cn_name": "亚速尔航空"
+    },
+    {
+        "order_prefix": "784",
+        "air_code": "CZ",
+        "cn_name": "中国南方航空"
+    },
+    {
+        "order_prefix": "657",
+        "air_code": "BT",
+        "cn_name": "波罗的海航空"
+    },
+    {
+        "order_prefix": "898",
+        "air_code": "JD",
+        "cn_name": "北京首都航空"
+    },
+    {
+        "order_prefix": "930",
+        "air_code": "OB",
+        "cn_name": "玻利维亚航空"
+    },
+    {
+        "order_prefix": "074",
+        "air_code": "KL",
+        "cn_name": "荷兰皇家航空"
+    },
+    {
+        "order_prefix": "032",
+        "air_code": "KP",
+        "cn_name": "ASKY航空"
+    },
+    {
+        "order_prefix": "",
+        "air_code": "3L",
+        "cn_name": "马耳他哈飞航空"
+    },
+    {
+        "order_prefix": "479",
+        "air_code": "ZH",
+        "cn_name": "深圳航空"
+    },
+    {
+        "order_prefix": "631",
+        "air_code": "GL",
+        "cn_name": "格陵兰航空"
+    },
+    {
+        "order_prefix": "220",
+        "air_code": "LH",
+        "cn_name": "汉莎航空"
+    },
+    {
+        "order_prefix": "643",
+        "air_code": "KM",
+        "cn_name": "马耳他航空"
+    },
+    {
+        "order_prefix": "088",
+        "air_code": "TV",
+        "cn_name": "西藏航空"
+    },
+    {
+        "order_prefix": "078",
+        "air_code": "CY",
+        "cn_name": "查理航空"
+    },
+    {
+        "order_prefix": "655",
+        "air_code": "DV",
+        "cn_name": "SCAT航空"
+    },
+    {
+        "order_prefix": "749",
+        "air_code": "4Z",
+        "cn_name": "南非空链"
+    },
+    {
+        "order_prefix": "474",
+        "air_code": "NT",
+        "cn_name": "宾特加那利群岛航空"
+    },
+    {
+        "order_prefix": "082",
+        "air_code": "SN",
+        "cn_name": "布鲁塞尔航空"
+    },
+    {
+        "order_prefix": "656",
+        "air_code": "PX",
+        "cn_name": "新几内亚航空"
+    },
+    {
+        "order_prefix": "244",
+        "air_code": "TN",
+        "cn_name": "塔希提航空"
+    },
+    {
+        "order_prefix": "109",
+        "air_code": "UR",
+        "cn_name": "乌干达航空"
+    },
+    {
+        "order_prefix": "755",
+        "air_code": "GZ",
+        "cn_name": "拉罗汤加航空"
+    },
+    {
+        "order_prefix": "135",
+        "air_code": "VT",
+        "cn_name": "塔希提航空"
+    },
+    {
+        "order_prefix": "636",
+        "air_code": "BP",
+        "cn_name": "博茨瓦纳航空"
+    },
+    {
+        "order_prefix": "797",
+        "air_code": "QS",
+        "cn_name": "智能之翼航空"
+    },
+    {
+        "order_prefix": "203",
+        "air_code": "5J",
+        "cn_name": "宿务太平洋航空"
+    },
+    {
+        "order_prefix": "106",
+        "air_code": "BW",
+        "cn_name": "加勒比航空"
+    },
+    {
+        "order_prefix": "044",
+        "air_code": "AR",
+        "cn_name": "阿根廷航空"
+    },
+    {
+        "order_prefix": "624",
+        "air_code": "PC",
+        "cn_name": "飞马航空"
+    },
+    {
+        "order_prefix": "605",
+        "air_code": "H2",
+        "cn_name": "天空航空"
+    },
+    {
+        "order_prefix": "160",
+        "air_code": "CX",
+        "cn_name": "国泰航空"
+    },
+    {
+        "order_prefix": "831",
+        "air_code": "OU",
+        "cn_name": "克罗地亚航空"
+    },
+    {
+        "order_prefix": "477",
+        "air_code": "NE",
+        "cn_name": "内斯马航空"
+    },
+    {
+        "order_prefix": "881",
+        "air_code": "DE",
+        "cn_name": "康多尔航空"
+    },
+    {
+        "order_prefix": "193",
+        "air_code": "IE",
+        "cn_name": "所罗门航空"
+    },
+    {
+        "order_prefix": "156",
+        "air_code": "2I",
+        "cn_name": "秘鲁星航空"
+    },
+    {
+        "order_prefix": "149",
+        "air_code": "LG",
+        "cn_name": "卢森堡航空"
+    },
+    {
+        "order_prefix": "483",
+        "air_code": "HF",
+        "cn_name": "科特迪瓦航空"
+    },
+    {
+        "order_prefix": "063",
+        "air_code": "SB",
+        "cn_name": "喀里多尼亚国际航空"
+    },
+    {
+        "order_prefix": "057",
+        "air_code": "AF",
+        "cn_name": "法国航空"
+    },
+    {
+        "order_prefix": "923",
+        "air_code": "SS",
+        "cn_name": "科西嘉国际航空"
+    },
+    {
+        "order_prefix": "053",
+        "air_code": "EI",
+        "cn_name": "爱尔兰航空"
+    },
+    {
+        "order_prefix": "682",
+        "air_code": "LM",
+        "cn_name": "洛根航空"
+    },
+    {
+        "order_prefix": "577",
+        "air_code": "AD",
+        "cn_name": "巴西蔚蓝航空"
+    },
+    {
+        "order_prefix": "275",
+        "air_code": "GP",
+        "cn_name": "APG航空"
+    },
+    {
+        "order_prefix": "333",
+        "air_code": "VB",
+        "cn_name": "Viva国家航空"
+    },
+    {
+        "order_prefix": "733",
+        "air_code": "KR",
+        "cn_name": "柬埔寨航空"
+    },
+    {
+        "order_prefix": "623",
+        "air_code": "FB",
+        "cn_name": "保加利亚航空"
+    },
+    {
+        "order_prefix": "",
+        "air_code": "3L",
+        "cn_name": "马耳他哈飞航空"
+    },
+    {
+        "order_prefix": "030",
+        "air_code": "VY",
+        "cn_name": "伏林航空"
+    },
+    {
+        "order_prefix": "627",
+        "air_code": "QV",
+        "cn_name": "老挝航空"
+    },
+    {
+        "order_prefix": "665",
+        "air_code": "UB",
+        "cn_name": "缅甸国家航空"
+    },
+    {
+        "order_prefix": "490",
+        "air_code": "HC",
+        "cn_name": "塞内加尔航空"
+    },
+    {
+        "order_prefix": "899",
+        "air_code": "ZL",
+        "cn_name": "区域快线"
+    },
+    {
+        "order_prefix": "230",
+        "air_code": "CM",
+        "cn_name": "巴拿马航空"
+    },
+    {
+        "order_prefix": "",
+        "air_code": "3L",
+        "cn_name": "马耳他哈飞航空"
+    },
+    {
+        "order_prefix": "796",
+        "air_code": "BJ",
+        "cn_name": "努维尔航空"
+    },
+    {
+        "order_prefix": "990",
+        "air_code": "JT*",
+        "cn_name": "狮子航空"
+    },
+    {
+        "order_prefix": "214",
+        "air_code": "PK",
+        "cn_name": "巴基斯坦国际航空"
+    },
+    {
+        "order_prefix": "712",
+        "air_code": "V7",
+        "cn_name": "伏特加航空"
+    },
+    {
+        "order_prefix": "564",
+        "air_code": "XQ",
+        "cn_name": "太阳快运"
+    },
+    {
+        "order_prefix": "228",
+        "air_code": "UK",
+        "cn_name": "远景航空"
+    },
+    {
+        "order_prefix": "365",
+        "air_code": "W2",
+        "cn_name": "FLEX航空"
+    },
+    {
+        "order_prefix": "769",
+        "air_code": "H9",
+        "cn_name": "喜马拉雅航空"
+    },
+    {
+        "order_prefix": "863",
+        "air_code": "VZ",
+        "cn_name": "泰国越捷航空"
+    },
+    {
+        "order_prefix": "390",
+        "air_code": "A3",
+        "cn_name": "爱琴海航空"
+    },
+    {
+        "order_prefix": "659",
+        "air_code": "P0",
+        "cn_name": "赞比亚航空"
+    },
+    {
+        "order_prefix": "",
+        "air_code": "3L",
+        "cn_name": "马耳他哈飞航空"
+    },
+    {
+        "order_prefix": "384",
+        "air_code": "RQ",
+        "cn_name": "卡姆航空"
+    },
+    {
+        "order_prefix": "672",
+        "air_code": "BI",
+        "cn_name": "文莱航空"
+    },
+    {
+        "order_prefix": "181",
+        "air_code": "Z6",
+        "cn_name": "第聂伯航空"
+    },
+    {
+        "order_prefix": "836",
+        "air_code": "NS",
+        "cn_name": "河北航空"
+    },
+    {
+        "order_prefix": "291",
+        "air_code": "R2",
+        "cn_name": "奥伦堡航空"
+    },
+    {
+        "order_prefix": "558",
+        "air_code": "5O",
+        "cn_name": "法国翔升航空"
+    },
+    {
+        "order_prefix": "396",
+        "air_code": "BF",
+        "cn_name": "法国蜜蜂航空"
+    },
+    {
+        "order_prefix": "663",
+        "air_code": "PU",
+        "cn_name": "加超航空"
+    },
+    {
+        "order_prefix": "391",
+        "air_code": "2M",
+        "cn_name": "玛雅岛航空"
+    },
+    {
+        "order_prefix": "518",
+        "air_code": "5T",
+        "cn_name": "北加拿大航空"
+    },
+    {
+        "order_prefix": "969",
+        "air_code": "ZA",
+        "cn_name": "柬埔寨天空吴哥航空"
+    },
+    {
+        "order_prefix": "118",
+        "air_code": "DT",
+        "cn_name": "安哥拉航空"
+    },
+    {
+        "order_prefix": "378",
+        "air_code": "KX",
+        "cn_name": "开曼航空"
+    },
+    {
+        "order_prefix": "080",
+        "air_code": "LO",
+        "cn_name": "波兰航空"
+    },
+    {
+        "order_prefix": "653",
+        "air_code": "JY",
+        "cn_name": "内加勒比航空"
+    },
+    {
+        "order_prefix": "504",
+        "air_code": "9X",
+        "cn_name": "南方航空快递"
+    },
+    {
+        "order_prefix": "123",
+        "air_code": "ON",
+        "cn_name": "瑙鲁航空"
+    },
+    {
+        "order_prefix": "595",
+        "air_code": "ZN",
+        "cn_name": "金丝雀航空"
+    },
+    {
+        "order_prefix": "999",
+        "air_code": "CA",
+        "cn_name": "中国国际航空"
+    },
+    {
+        "order_prefix": "606",
+        "air_code": "A9",
+        "cn_name": "格鲁吉亚航空"
+    },
+    {
+        "order_prefix": "",
+        "air_code": "3L",
+        "cn_name": "马耳他哈飞航空"
+    },
+    {
+        "order_prefix": "202",
+        "air_code": "TA",
+        "cn_name": "TACA航空"
+    },
+    {
+        "order_prefix": "891",
+        "air_code": "GJ",
+        "cn_name": "浙江长龙航空"
+    },
+    {
+        "order_prefix": "413",
+        "air_code": "SZ",
+        "cn_name": "索蒙航空"
+    },
+    {
+        "order_prefix": "225",
+        "air_code": "5Z",
+        "cn_name": "塞马利航空"
+    },
+    {
+        "order_prefix": "",
+        "air_code": "3L",
+        "cn_name": "马耳他哈飞航空"
+    },
+    {
+        "order_prefix": "",
+        "air_code": "3L",
+        "cn_name": "马耳他哈飞航空"
+    },
+    {
+        "order_prefix": "",
+        "air_code": "3L",
+        "cn_name": "马耳他哈飞航空"
+    }
+]

@@ -1,0 +1,37 @@
+[Unit]
+Description=Spider Web Service
+After=network.target
+Wants=network.target
+
+[Service]
+Type=notify
+User=root
+Group=root
+WorkingDirectory=/path/to/your/spider_app_tool
+Environment=PATH=/path/to/your/venv/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+Environment=PYTHONPATH=/path/to/your/spider_app_tool/proto_data
+
+ExecStart=/path/to/your/venv/bin/gunicorn -c gunicorn.conf.py spider_web_main:app
+ExecReload=/bin/kill -s HUP $MAINPID
+KillMode=mixed
+TimeoutStopSec=5
+PrivateTmp=true
+Restart=always
+RestartSec=10
+
+# 安全设置
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/path/to/your/spider_app_tool/logs
+PrivateDevices=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+
+# 资源限制
+LimitNOFILE=65536
+LimitNPROC=4096
+
+[Install]
+WantedBy=multi-user.target 
